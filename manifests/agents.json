@@ -4,7 +4,7 @@
     "repo": "https://github.com/vercel-labs/skills",
     "section": "Supported Agents",
     "license": "MIT",
-    "retrievedAt": "2026-11-06"
+    "retrievedAt": "2026-12-10"
   },
   "agents": [
     {
@@ -140,6 +140,12 @@
       "globalPath": "~/.agents/skills"
     },
     {
+      "id": "zencoder",
+      "name": "Zencoder",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
       "id": "codearts-agent",
       "name": "CodeArts Agent",
       "projectPath": ".codeartsdoer/skills",
@@ -244,7 +250,7 @@
     {
       "id": "goose",
       "name": "Goose",
-      "projectPath": ".goose/skills",
+      "projectPath": ".agents/skills",
       "globalPath": "~/.config/goose/skills"
     },
     {
@@ -444,12 +450,6 @@
       "name": "ZCode",
       "projectPath": ".zcode/skills",
       "globalPath": "~/.zcode/skills"
-    },
-    {
-      "id": "zencoder",
-      "name": "Zencoder",
-      "projectPath": ".zencoder/skills",
-      "globalPath": "~/.zencoder/skills"
     },
     {
       "id": "zenflow",
