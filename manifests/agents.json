@@ -4,7 +4,7 @@
     "repo": "https://github.com/vercel-labs/skills",
     "section": "Supported Agents",
     "license": "MIT",
-    "retrievedAt": "2026-12-10"
+    "retrievedAt": "2026-12-17"
   },
   "agents": [
     {
@@ -17,19 +17,295 @@
       "id": "amp",
       "name": "Amp",
       "projectPath": ".agents/skills",
-      "globalPath": "~/.config/agents/skills"
+      "globalPath": "~/.agents/skills"
     },
     {
-      "id": "replit",
-      "name": "Replit",
+      "id": "antigravity-cli",
+      "name": "Antigravity CLI",
       "projectPath": ".agents/skills",
-      "globalPath": "~/.config/agents/skills"
+      "globalPath": "~/.agents/skills"
     },
     {
-      "id": "universal",
-      "name": "Universal",
+      "id": "autohand-code",
+      "name": "Autohand Code CLI",
       "projectPath": ".agents/skills",
-      "globalPath": "~/.config/agents/skills"
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "augment",
+      "name": "Augment",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "codestudio",
+      "name": "Code Studio",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "command-code",
+      "name": "Command Code",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "crush",
+      "name": "Crush",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "deepagents",
+      "name": "Deep Agents",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "devin",
+      "name": "Devin for Terminal",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "dexto",
+      "name": "Dexto",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "droid",
+      "name": "Droid",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "firebender",
+      "name": "Firebender",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "fx",
+      "name": "fx",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "github-copilot",
+      "name": "GitHub Copilot",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "goose",
+      "name": "Goose",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "grok",
+      "name": "Grok Build",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "junie",
+      "name": "Junie",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "kilo",
+      "name": "Kilo Code",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "kimchi",
+      "name": "Kimchi",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "kimi-code-cli",
+      "name": "Kimi Code CLI",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "kiro-cli",
+      "name": "Kiro CLI",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "loaf",
+      "name": "Loaf",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "mcpjam",
+      "name": "MCPJam",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "minimax-code",
+      "name": "MiniMax Code",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "mistral-vibe",
+      "name": "Mistral Vibe",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "mux",
+      "name": "Mux",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "openhands",
+      "name": "OpenHands",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "pi",
+      "name": "Pi",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "posit-assistant",
+      "name": "Posit Assistant",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "qoder",
+      "name": "Qoder",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "qoder-cn",
+      "name": "Qoder CN",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "qwen-code",
+      "name": "Qwen Code",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "reasonix",
+      "name": "Reasonix",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "rovodev",
+      "name": "Rovo Dev",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "roo",
+      "name": "Roo Code",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "sarvam-code",
+      "name": "Sarvam Code",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "tabnine-cli",
+      "name": "Tabnine CLI",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "zcode",
+      "name": "ZCode",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "zencoder",
+      "name": "Zencoder",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "zenflow",
+      "name": "Zenflow",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
+    },
+    {
+      "id": "pochi",
+      "name": "Pochi",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.agents/skills"
     },
     {
       "id": "antigravity",
@@ -38,28 +314,10 @@
       "globalPath": "~/.gemini/config/skills"
     },
     {
-      "id": "antigravity-cli",
-      "name": "Antigravity CLI",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.gemini/config/skills"
-    },
-    {
       "id": "astrbot",
       "name": "AstrBot",
       "projectPath": "data/skills",
       "globalPath": "~/.astrbot/data/skills"
-    },
-    {
-      "id": "autohand-code",
-      "name": "Autohand Code CLI",
-      "projectPath": ".autohand/skills",
-      "globalPath": "~/.autohand/skills"
-    },
-    {
-      "id": "augment",
-      "name": "Augment",
-      "projectPath": ".augment/skills",
-      "globalPath": "~/.augment/skills"
     },
     {
       "id": "bob",
@@ -76,74 +334,8 @@
     {
       "id": "openclaw",
       "name": "OpenClaw",
-      "projectPath": "skills",
+      "projectPath": ".agents/skills",
       "globalPath": "~/.openclaw/skills"
-    },
-    {
-      "id": "cline",
-      "name": "Cline",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "codex",
-      "name": "Codex",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "dexto",
-      "name": "Dexto",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "fx",
-      "name": "fx",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "kimi-code-cli",
-      "name": "Kimi Code CLI",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "loaf",
-      "name": "Loaf",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "pi",
-      "name": "Pi",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "sarvam-code",
-      "name": "Sarvam Code",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "warp",
-      "name": "Warp",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "zed",
-      "name": "Zed",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
-    },
-    {
-      "id": "zencoder",
-      "name": "Zencoder",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.agents/skills"
     },
     {
       "id": "codearts-agent",
@@ -164,18 +356,6 @@
       "globalPath": "~/.codemaker/skills"
     },
     {
-      "id": "codestudio",
-      "name": "Code Studio",
-      "projectPath": ".codestudio/skills",
-      "globalPath": "~/.codestudio/skills"
-    },
-    {
-      "id": "command-code",
-      "name": "Command Code",
-      "projectPath": ".commandcode/skills",
-      "globalPath": "~/.commandcode/skills"
-    },
-    {
       "id": "continue",
       "name": "Continue",
       "projectPath": ".continue/skills",
@@ -184,38 +364,8 @@
     {
       "id": "cortex",
       "name": "Cortex Code",
-      "projectPath": ".cortex/skills",
+      "projectPath": ".agents/skills",
       "globalPath": "~/.snowflake/cortex/skills"
-    },
-    {
-      "id": "crush",
-      "name": "Crush",
-      "projectPath": ".crush/skills",
-      "globalPath": "~/.config/crush/skills"
-    },
-    {
-      "id": "cursor",
-      "name": "Cursor",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.cursor/skills"
-    },
-    {
-      "id": "deepagents",
-      "name": "Deep Agents",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.deepagents/agent/skills"
-    },
-    {
-      "id": "devin",
-      "name": "Devin for Terminal",
-      "projectPath": ".devin/skills",
-      "globalPath": "~/.config/devin/skills"
-    },
-    {
-      "id": "droid",
-      "name": "Droid",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.factory/skills"
     },
     {
       "id": "eve",
@@ -224,45 +374,15 @@
       "globalPath": null
     },
     {
-      "id": "firebender",
-      "name": "Firebender",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.firebender/skills"
-    },
-    {
       "id": "forgecode",
       "name": "ForgeCode",
       "projectPath": ".forge/skills",
-      "globalPath": "~/.forge/skills"
-    },
-    {
-      "id": "gemini-cli",
-      "name": "Gemini CLI",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.gemini/skills"
-    },
-    {
-      "id": "github-copilot",
-      "name": "GitHub Copilot",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.copilot/skills"
-    },
-    {
-      "id": "goose",
-      "name": "Goose",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.config/goose/skills"
-    },
-    {
-      "id": "grok",
-      "name": "Grok Build",
-      "projectPath": ".grok/skills",
-      "globalPath": "~/.grok/skills"
+      "globalPath": "~/.agents/skills"
     },
     {
       "id": "hermes-agent",
       "name": "Hermes Agent",
-      "projectPath": ".hermes/skills",
+      "projectPath": ".agents/skills",
       "globalPath": "~/.hermes/skills"
     },
     {
@@ -275,37 +395,7 @@
       "id": "jazz",
       "name": "Jazz",
       "projectPath": ".jazz/skills",
-      "globalPath": "~/.jazz/skills"
-    },
-    {
-      "id": "junie",
-      "name": "Junie",
-      "projectPath": ".junie/skills",
-      "globalPath": "~/.junie/skills"
-    },
-    {
-      "id": "iflow-cli",
-      "name": "iFlow CLI",
-      "projectPath": ".iflow/skills",
-      "globalPath": "~/.iflow/skills"
-    },
-    {
-      "id": "kilo",
-      "name": "Kilo Code",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.kilo/skills"
-    },
-    {
-      "id": "kimchi",
-      "name": "Kimchi",
-      "projectPath": ".kimchi/skills",
-      "globalPath": "~/.config/kimchi/harness/skills"
-    },
-    {
-      "id": "kiro-cli",
-      "name": "Kiro CLI",
-      "projectPath": ".kiro/skills",
-      "globalPath": "~/.kiro/skills"
+      "globalPath": "~/.agents/skills"
     },
     {
       "id": "kode",
@@ -320,100 +410,28 @@
       "globalPath": "~/.lingma/skills"
     },
     {
-      "id": "mcpjam",
-      "name": "MCPJam",
-      "projectPath": ".mcpjam/skills",
-      "globalPath": "~/.mcpjam/skills"
-    },
-    {
-      "id": "minimax-code",
-      "name": "MiniMax Code",
-      "projectPath": ".minimax/skills",
-      "globalPath": "~/.minimax/skills"
-    },
-    {
-      "id": "mistral-vibe",
-      "name": "Mistral Vibe",
-      "projectPath": ".vibe/skills",
-      "globalPath": "~/.vibe/skills"
-    },
-    {
       "id": "moxby",
       "name": "Moxby",
       "projectPath": ".moxby/skills",
       "globalPath": "~/.moxby/skills"
     },
     {
-      "id": "mux",
-      "name": "Mux",
-      "projectPath": ".mux/skills",
-      "globalPath": "~/.mux/skills"
-    },
-    {
-      "id": "opencode",
-      "name": "OpenCode",
-      "projectPath": ".agents/skills",
-      "globalPath": "~/.config/opencode/skills"
-    },
-    {
-      "id": "openhands",
-      "name": "OpenHands",
-      "projectPath": ".openhands/skills",
-      "globalPath": "~/.openhands/skills"
-    },
-    {
       "id": "ona",
       "name": "Ona",
-      "projectPath": ".ona/skills",
+      "projectPath": ".agents/skills",
       "globalPath": "~/.ona/skills"
     },
     {
-      "id": "posit-assistant",
-      "name": "Posit Assistant",
-      "projectPath": ".posit/assistant/skills",
-      "globalPath": "~/.posit/assistant/skills"
+      "id": "replit",
+      "name": "Replit",
+      "projectPath": ".agents/skills",
+      "globalPath": null
     },
     {
-      "id": "qoder",
-      "name": "Qoder",
-      "projectPath": ".qoder/skills",
-      "globalPath": "~/.qoder/skills"
-    },
-    {
-      "id": "qoder-cn",
-      "name": "Qoder CN",
-      "projectPath": ".qoder/skills",
-      "globalPath": "~/.qoder-cn/skills"
-    },
-    {
-      "id": "qwen-code",
-      "name": "Qwen Code",
-      "projectPath": ".qwen/skills",
-      "globalPath": "~/.qwen/skills"
-    },
-    {
-      "id": "reasonix",
-      "name": "Reasonix",
-      "projectPath": ".reasonix/skills",
-      "globalPath": "~/.reasonix/skills"
-    },
-    {
-      "id": "rovodev",
-      "name": "Rovo Dev",
-      "projectPath": ".rovodev/skills",
-      "globalPath": "~/.rovodev/skills"
-    },
-    {
-      "id": "roo",
-      "name": "Roo Code",
-      "projectPath": ".roo/skills",
-      "globalPath": "~/.roo/skills"
-    },
-    {
-      "id": "tabnine-cli",
-      "name": "Tabnine CLI",
-      "projectPath": ".tabnine/agent/skills",
-      "globalPath": "~/.tabnine/agent/skills"
+      "id": "promptscript",
+      "name": "PromptScript",
+      "projectPath": ".agents/skills",
+      "globalPath": null
     },
     {
       "id": "terramind",
@@ -440,46 +458,22 @@
       "globalPath": "~/.trae-cn/skills"
     },
     {
-      "id": "windsurf",
-      "name": "Windsurf",
-      "projectPath": ".windsurf/skills",
-      "globalPath": "~/.codeium/windsurf/skills"
-    },
-    {
-      "id": "zcode",
-      "name": "ZCode",
-      "projectPath": ".zcode/skills",
-      "globalPath": "~/.zcode/skills"
-    },
-    {
-      "id": "zenflow",
-      "name": "Zenflow",
-      "projectPath": ".zencoder/skills",
-      "globalPath": "~/.zencoder/skills"
-    },
-    {
       "id": "neovate",
       "name": "Neovate",
       "projectPath": ".neovate/skills",
       "globalPath": "~/.neovate/skills"
     },
     {
-      "id": "pochi",
-      "name": "Pochi",
-      "projectPath": ".pochi/skills",
-      "globalPath": "~/.pochi/skills"
-    },
-    {
-      "id": "promptscript",
-      "name": "PromptScript",
-      "projectPath": ".agents/skills",
-      "globalPath": null
-    },
-    {
       "id": "adal",
       "name": "AdaL",
       "projectPath": ".adal/skills",
       "globalPath": "~/.adal/skills"
+    },
+    {
+      "id": "universal",
+      "name": "Universal",
+      "projectPath": ".agents/skills",
+      "globalPath": "~/.config/agents/skills"
     }
   ]
 }

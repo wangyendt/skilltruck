@@ -358,7 +358,7 @@ Built-in `manifests/agents.json` is compiled based on:
 - Repository: `vercel-labs/skills`
 - Section: `Supported Agents`
 - License: MIT
-- Retrieved at: 2026-12-10
+- Retrieved at: 2026-12-17
 
 Maintenance rule:
 
